@@ -81,8 +81,13 @@
 
 ### Features
 
+#### initialize
+* create RSA key for signing blinded voter B addresses
+
 #### sign B blinded voter address
 * voter needs to be strongly authenticated by having signed blinded B address with its public address A privKey
+* remember to use a different blinding factor for each voter
+* candidate must only sign one B blinded address and only once for each voter
 
 #### reveal vote
 * sign transaction to send funds from B' to C'
