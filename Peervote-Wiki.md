@@ -1,3 +1,7 @@
+# Voting process
+
+![Process diagram (SVG)](http://peervotes.appspot.com/static/process.svg)
+
 # Main modules
 
 ## Organizer module
