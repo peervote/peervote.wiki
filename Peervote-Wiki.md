@@ -1,6 +1,6 @@
 # Voting process
 
-![Process diagram (SVG)](http://peervotes.appspot.com/static/process.svg)
+![Process diagram (SVG)](http://peervotes.appspot.com/static/process.svg?2)
 
 # Main modules
 
