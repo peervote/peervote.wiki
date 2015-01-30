@@ -14,10 +14,17 @@
 * update voter
 * delete voter
 
+### Candidate CRUD
+
+* create candidate
+* update candidate
+* delete candidate
+
 ### Other features
 
 #### initialize ballot
 * create O address
+* organizer public address O should be multisig secured
 * wait for funds to arrive in O
 
 #### get ballot state
@@ -30,7 +37,12 @@
 
 #### Register/validate voter
 * register and validate voter identity
-* create/register voter public address A
+* create/register and validate voter public address A
+
+#### Register/validate candidate
+* register and validate candidate identity
+* create/register and validate voter public address C
+* candidate public address C should be multisig secured
 
 #### generate B address on anonymous voter request
 * create address B P2SH 2-of-2 multisig (O, D) where D is voter anonymous pubKey
@@ -54,20 +66,11 @@
 * broadcast transaction or return it signed to user
 
 #### reveal vote
-* create and sign transaction to send funds to C
-* send transaction to C for signing and broadcast
-* broadcast transaction if not done by C
+* create and sign transaction to send funds from B' to C
+* send transaction to candidate C for signing and broadcast
+* broadcast transaction if not handled by candidate C
 
 ##### Vote
-
-### Candidate
-
-#### CRUD
-
-* create candidate
-* update candidate
-* delete candidate
-
 
 ## Candidate module
 
@@ -75,6 +78,10 @@
 
 #### sign B blinded voter address
 * voter needs to be strongly authenticated by having signed blinded B address with its public address A privKey
+
+#### reveal vote
+* sign transaction to send funds from B' to C
+* broadcast transaction if not handled by organizer
 
 ## Voter module
 
