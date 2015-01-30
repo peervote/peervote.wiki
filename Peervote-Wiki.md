@@ -1,6 +1,6 @@
 # Voting process
 
-![Process diagram (SVG)](http://peervotes.appspot.com/static/process.svg?2)
+![Process diagram (SVG)](http://peervotes.appspot.com/static/process.svg?3)
 
 # Main modules
 
@@ -46,8 +46,8 @@
 #### Register/validate candidate
 * register and validate candidate identity
 * create/register and validate candidate public address C used for signing transactions
-* create/register and validate candidate public address C' used for collecting votes
-* candidate public address C' should be multisig secured
+* create candidate public P2SH 2-of-2-multisig(0, C) address R used for collecting votes
+* candidate public address R should be multisig secured
 
 #### generate B address on anonymous voter request
 * create address B P2SH 2-of-2 multisig (O, D) where D is voter anonymous pubKey
@@ -71,7 +71,7 @@
 * broadcast transaction or return it signed to user
 
 #### reveal vote
-* create and sign transaction to send funds from B' to C'
+* create and sign transaction to send funds from B' to R
 * send transaction to candidate C for signing and broadcast
 * broadcast transaction if not handled by candidate C
 
@@ -90,7 +90,7 @@
 * candidate must only sign one B blinded address and only once for each voter
 
 #### reveal vote
-* sign transaction to send funds from B' to C'
+* sign transaction to send funds from B' to R
 * broadcast transaction if not handled by organizer
 
 ## Voter module
