@@ -45,8 +45,9 @@
 
 #### Register/validate candidate
 * register and validate candidate identity
-* create/register and validate voter public address C
-* candidate public address C should be multisig secured
+* create/register and validate candidate public address C used for signing transactions
+* create/register and validate candidate public address C' used for collecting votes
+* candidate public address C' should be multisig secured
 
 #### generate B address on anonymous voter request
 * create address B P2SH 2-of-2 multisig (O, D) where D is voter anonymous pubKey
