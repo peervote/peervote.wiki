@@ -18,11 +18,16 @@
 
 #### get ballot state
 * created
+* address O funded
 * voters list validated
-* O funded
-* F addresses funded
 * candidates list validated
+* F addresses funded
 * ...
+
+#### generate B address for anonymous voter
+* create address B P2SH 2-of-2 multisig (O, D) where D is voter anonymous pubKey
+
+#### relay voter blind signing requests to candidates
 
 #### validate B address sent by anonymous voter
 * validate B address and signatures from candidates sent by voter
