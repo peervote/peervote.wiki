@@ -2,21 +2,25 @@
 
 ## Organizer module
 
-### Ballot
-
-#### CRUD
+### Ballot CRUD
 
 * create ballot
 * update ballot
 * delete ballot
 
-#### Other features
+### Voter CRUD
 
-##### initialize ballot
+* create voter
+* update voter
+* delete voter
+
+### Other features
+
+#### initialize ballot
 * create O address
 * wait for funds to arrive in O
 
-##### get ballot state
+#### get ballot state
 * created
 * address O funded
 * voters list validated
@@ -24,12 +28,18 @@
 * F addresses funded
 * ...
 
-##### generate B address for anonymous voter
+#### Register/validate voter
+* register and validate voter identity
+* create/register voter public address A
+
+#### generate B address on anonymous voter request
 * create address B P2SH 2-of-2 multisig (O, D) where D is voter anonymous pubKey
+* should be protected against abuse to avoid DoS
 
-##### relay voter blind signing requests to candidates
+#### relay voter address B blind signing requests to candidates
+* voter needs to be strongly authenticated by signing blinded B address with its public address A privKey
 
-##### validate B address sent by anonymous voter
+#### validate B address sent by anonymous voter
 * validate B address and signatures from candidates sent by voter
 * create address F P2SH N-of-N multisig (O, C1, C2, ...)
 * send funds from O to F
@@ -38,42 +48,15 @@
 * have this transaction signed by all candidates
 * broadcast transaction
 
-##### validate voting transaction sent by voter
+#### validate voting transaction sent by voter
 * verify transaction input is valid (valid B address, funds originating from O, etc.) 
 * verify transaction output (valid B' address, etc.)
 * broadcast transaction or return it signed to user
 
-##### reveal vote
+#### reveal vote
 * create and sign transaction to send funds to C
 * send transaction to C for signing and broadcast
 * broadcast transaction if not done by C
-
-### Voter
-
-#### CRUD
-
-* create voter
-* update voter
-* delete voter
-
-#### Other features
-
-##### Create public address A
-##### Create anonymous key pair (d, D)
-
-##### Anonymously request B address from organizer
-* send D as a parameter of request, B is a P2SH 2-of-2 multisig (O, D)
-
-##### Gather B address signatures from candidates
-* request blinding factors from each candidate
-* blind B address
-* sign B address with A pubkey
-* send blinded B address, B address A signature to each candidate from signing
-* wait for each candidate returning blinded signatures
-* unblind returned signatures
-
-##### Send B address and corresponding signatures by candidates to organizer
-* if B 
 
 ##### Vote
 
@@ -88,7 +71,30 @@
 
 ## Candidate module
 
+### Features
+
+#### sign B blinded voter address
+* voter needs to be strongly authenticated by having signed blinded B address with its public address A privKey
+
 ## Voter module
+
+### Features
+
+#### Create anonymous key pair (d, D)
+
+#### Anonymously request B address from organizer
+* send D as a parameter of request, B is a P2SH 2-of-2 multisig (O, D)
+
+#### Gather B address signatures from candidates
+* request blinding factors from each candidate
+* blind B address
+* sign B address with A pubkey
+* send blinded B address, B address A signature to each candidate from signing
+* wait for each candidate returning blinded signatures
+* unblind returned signatures
+
+#### Send B address and corresponding signatures by candidates to organizer
+* if B 
 
 
 
