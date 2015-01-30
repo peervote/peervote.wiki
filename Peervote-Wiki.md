@@ -71,7 +71,7 @@
 * broadcast transaction or return it signed to user
 
 #### reveal vote
-* create and sign transaction to send funds from B' to C
+* create and sign transaction to send funds from B' to C'
 * send transaction to candidate C for signing and broadcast
 * broadcast transaction if not handled by candidate C
 
@@ -85,7 +85,7 @@
 * voter needs to be strongly authenticated by having signed blinded B address with its public address A privKey
 
 #### reveal vote
-* sign transaction to send funds from B' to C
+* sign transaction to send funds from B' to C'
 * broadcast transaction if not handled by organizer
 
 ## Voter module
