@@ -1,6 +1,6 @@
 # Voting process
 
-![Process diagram (SVG)](http://peervotes.appspot.com/static/process.svg?3)
+![Process diagram (SVG)](http://peervotes.appspot.com/static/process.svg?4)
 
 # Main modules
 
@@ -67,11 +67,11 @@
 
 #### validate voting transaction sent by voter
 * verify transaction input is valid (valid B address, funds originating from O, etc.) 
-* verify transaction output (valid B' address, etc.)
+* verify transaction output (valid V address, etc.)
 * broadcast transaction or return it signed to user
 
 #### reveal vote
-* create and sign transaction to send funds from B' to R
+* create and sign transaction to send funds from V to R
 * send transaction to candidate C for signing and broadcast
 * broadcast transaction if not handled by candidate C
 
@@ -90,7 +90,7 @@
 * candidate must only sign one B blinded address and only once for each voter
 
 #### reveal vote
-* sign transaction to send funds from B' to R
+* sign transaction to send funds from V to R
 * broadcast transaction if not handled by organizer
 
 ## Voter module
