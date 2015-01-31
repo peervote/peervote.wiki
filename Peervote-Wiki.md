@@ -97,6 +97,8 @@
 
 ### Features
 
+#### Create key pair (a, A), A will be publicly linked to voter identity
+
 #### Create anonymous key pair (d, D)
 
 #### Anonymously request B address from organizer
@@ -105,13 +107,13 @@
 #### Gather B address signatures from candidates
 * request blinding factors from each candidate
 * blind B address
-* sign B address with A pubkey
-* send blinded B address, B address A signature to each candidate from signing
+* sign B address with 'a'
+* send blinded B address, blinded B address 'a' signature to each candidate for signing
 * wait for each candidate returning blinded signatures
 * unblind returned signatures
 
 #### Send B address and corresponding signatures by candidates to organizer
-* if B 
+*
 
 
 
