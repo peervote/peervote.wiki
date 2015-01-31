@@ -107,7 +107,7 @@
 #### Gather B address signatures from candidates
 * request blinding factors from each candidate
 * blind B address
-* sign B address with 'a'
+* sign blinded B address with 'a'
 * send blinded B address, blinded B address 'a' signature to each candidate for signing
 * wait for each candidate returning blinded signatures
 * unblind returned signatures
