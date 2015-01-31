@@ -113,7 +113,6 @@
 * unblind returned signatures
 
 #### Send B address and corresponding signatures by candidates to organizer
-*
 
 #### Vote by spending funds from B to V
 * create transaction spending funds from B to V a P2SH address 2-of-3 multisig (O, D, C)
