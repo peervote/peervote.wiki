@@ -41,7 +41,7 @@
 
 #### Register/validate voter
 * register and validate voter identity
-* create/register and validate voter public address A
+* register and validate voter public address A
 
 #### Register/validate candidate
 * register and validate candidate identity
