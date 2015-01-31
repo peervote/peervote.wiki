@@ -41,7 +41,7 @@
 
 #### Register/validate voter
 * register and validate voter identity
-* register and validate voter public address A
+* register and validate voter public address A (A private key required for requesting B signatures)
 
 #### Register/validate candidate
 * register and validate candidate identity
